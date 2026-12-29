@@ -1,0 +1,502 @@
+--------- beginning of main
+12-29 11:29:28.588 27813 27858 I appium  : channel read: GET /session/ecce82b5-a2c3-4743-9a3c-69fa27106a65/screenshot
+12-29 11:29:28.589 20906 16815 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:28.589 27813 27858 I appium  : CaptureScreenshot command
+12-29 11:29:28.589 20871 17441 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:28.589 20906 21031 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:28.589  2275  3047 D RecentsModel: onTaskStackChangedBackground
+12-29 11:29:28.590 20871 17340 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:28.590 20906 21031 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:28.590 20871 17441 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:28.590 20906 16815 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:28.590  6294 10749 I SCTaskStackListener: onTaskStackChanged! inSplit = false
+12-29 11:29:28.592  6294 10215 I SCTaskStackListener: onTaskStackChanged! inSplit = false
+12-29 11:29:28.593  2275  2872 W RecentsModel: getRunningTask   taskInfo=TaskInfo{userId=0 taskId=3617 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.miui.notes/.ui.NotesListActivity } baseActivity=ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity} topActivity=ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity} origActivity=null realActivity=ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity} numActivities=1 lastActiveTime=204432898 supportsSplitScreenMultiWindow=true supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@72ecd0c} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{4af2655 com.miui.notes.ui.NotesListActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden mIsCastMode=false mTopActivityMediaSize=null mTopActivityRecordName=ActivityRecord{122b88a u0 com.miui.notes/.ui.NotesListActivity t3617} mTopActivityOrientation=1 mTopActivityWindowIsNowVisible=true isTranslucent=false isEmbedded=false shouldBeVisible=true isImmersive=false mBehindAppLockPkg=null mOriginatingUid=0}
+12-29 11:29:28.593  2275  2872 W RecentsModel: getTaskInfoIgnoreHomeAndFreeform   taskInfo=ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity}
+12-29 11:29:28.593  2275  2872 D ActivityManagerWrapper: getTaskId :3617
+12-29 11:29:28.594  2275  2872 E ActivityManagerWrapper: get all recent tasks force including 3617
+12-29 11:29:28.595  2545  2545 D Utilities:  oldHints : 0 backDisposition : 0 imeShown : false hints 0
+--------- beginning of system
+12-29 11:29:28.599  1747  1833 D DisplayModeDirectorImpl: use smart display refresh rate policy
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: size=22
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3617   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3616   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.miui.calculator/com.miui.calculator.cal.CalculatorActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3646   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=276824064 cmp=ComponentInfo{io.appium.settings/io.appium.settings.Settings} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3603   userId=0   windowMode=1   baseIntent=Intent { act=android.settings.BLUETOOTH_SETTINGS flag=268435456 cmp=ComponentInfo{com.android.settings/com.android.settings.Settings$BluetoothSettingsActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3631   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3613   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3632   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.VIEW flag=268959744 cmp=ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixEditorActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3585   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.whatsapp/com.whatsapp.Main} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3608   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3630   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3607   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.twitter.android/com.x.android.main.MainActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3625   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3628   userId=10   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.microsoft.teams/com.microsoft.skype.teams.Launcher} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3626   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{br.com.ahgora.ahgoramulti/br.com.ahgora.ahgoramulti.splash.SplashActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3623   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClockTabActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3612   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.miui.gallery/com.miui.gallery.activity.HomePageActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3606   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.spotify.music/com.spotify.music.MainActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3621   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3614   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3615   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.VIEW flag=335544320 cmp=ComponentInfo{com.miui.android.fashiongallery/com.miui.cw.feature.ui.dispatch.DispatchActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3609   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.VIEW flag=268959744 cmp=ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixEditorActivity} }
+12-29 11:29:28.604  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3581   userId=0   windowMode=1   baseIntent=Intent { act=android.settings.SETTINGS flag=268435456 cmp=ComponentInfo{com.android.settings/com.android.settings.MiuiSettings} }
+12-29 11:29:28.606  1050  1050 I BufferQueueDebug: [Surface(name=7008173 InputMethod#33989)/@0x57c1cf - animation-leash of insets_animation#35996](this:0xb4000074e7e3da50,id:-1,api:0,p:-1,c:1050) onDestructor()
+12-29 11:29:28.609  1747  4963 I ActivityManager: Bring down service for stopServiceToken :ServiceRecord{be11ba9 u0 com.google.android.gms/.chimera.GmsIntentOperationService}
+12-29 11:29:28.612  1747  2837 I ActivityManager: Bring down service for stopServiceToken :ServiceRecord{a5eb63a u0 com.google.android.gms/.chimera.PersistentIntentOperationService}
+12-29 11:29:28.615  1747  2837 I ActivityManager: Bring down service for stopServiceToken :ServiceRecord{2fc752e u10 com.google.android.gms/.chimera.GmsIntentOperationService}
+12-29 11:29:28.615  2275  2872 D WorldCirculate: getWorldCirculateInfo, taskInfo.baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.deskclock/.DeskClockTabActivity }, displayId=-1, but get Display failed
+12-29 11:29:28.615  1747  2837 I SmartPower: com.google.android.gms/1010149(11966): idle->background(4027ms) R(service destroy com.google.android.gms/.chimera.GmsIntentOperationService) adj=500.
+12-29 11:29:28.615  2275  2872 D WorldCirculate: getWorldCirculateInfo, taskInfo.baseIntent=Intent { act=android.intent.action.VIEW dat=miglobal://wallpapercarousel/... flg=0x14000000 cmp=com.miui.android.fashiongallery/com.miui.cw.feature.ui.dispatch.DispatchActivity }, displayId=-1, but get Display failed
+12-29 11:29:28.617  1330  1459 E mtk_storageproxyd: ipc-trustonic: ipc_trustonic_connect: Unable to resolve family name (-12)
+12-29 11:29:28.618  2275  2872 D RecentsModel: onTaskStackChangedBackground    MSG_TASK_STACK_CHANGE
+12-29 11:29:28.618  2275  2872 D RecentsModel: preloadRecents
+12-29 11:29:28.618  2275  2872 W RecentsModel: getRunningTask
+12-29 11:29:28.620  2275  2872 W RecentsModel: getRunningTask   taskInfo=TaskInfo{userId=0 taskId=3617 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.miui.notes/.ui.NotesListActivity } baseActivity=ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity} topActivity=ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity} origActivity=null realActivity=ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity} numActivities=1 lastActiveTime=204432926 supportsSplitScreenMultiWindow=true supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@9809ac2} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{ef530d3 com.miui.notes.ui.NotesListActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden mIsCastMode=false mTopActivityMediaSize=null mTopActivityRecordName=ActivityRecord{122b88a u0 com.miui.notes/.ui.NotesListActivity t3617} mTopActivityOrientation=1 mTopActivityWindowIsNowVisible=true isTranslucent=false isEmbedded=false shouldBeVisible=true isImmersive=false mBehindAppLockPkg=null mOriginatingUid=0}
+12-29 11:29:28.620  2275  2872 W RecentsModel: getTaskInfoIgnoreHomeAndFreeform   taskInfo=ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity}
+12-29 11:29:28.620  2275  2872 D ActivityManagerWrapper: getTaskId :3617
+12-29 11:29:28.621  2275  2872 E ActivityManagerWrapper: get all recent tasks force including 3617
+12-29 11:29:28.628  2275  2872 E ActivityManagerWrapper: getRecentTasks: size=22
+12-29 11:29:28.628  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3617   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity} }
+12-29 11:29:28.628  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3616   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.miui.calculator/com.miui.calculator.cal.CalculatorActivity} }
+12-29 11:29:28.628  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3646   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=276824064 cmp=ComponentInfo{io.appium.settings/io.appium.settings.Settings} }
+12-29 11:29:28.628  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3603   userId=0   windowMode=1   baseIntent=Intent { act=android.settings.BLUETOOTH_SETTINGS flag=268435456 cmp=ComponentInfo{com.android.settings/com.android.settings.Settings$BluetoothSettingsActivity} }
+12-29 11:29:28.628  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3631   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} }
+12-29 11:29:28.628  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3613   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity} }
+12-29 11:29:28.628  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3632   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.VIEW flag=268959744 cmp=ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixEditorActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3585   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.whatsapp/com.whatsapp.Main} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3608   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3630   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3607   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.twitter.android/com.x.android.main.MainActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3625   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3628   userId=10   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.microsoft.teams/com.microsoft.skype.teams.Launcher} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3626   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{br.com.ahgora.ahgoramulti/br.com.ahgora.ahgoramulti.splash.SplashActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3623   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClockTabActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3612   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.miui.gallery/com.miui.gallery.activity.HomePageActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3606   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.spotify.music/com.spotify.music.MainActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3621   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3614   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3615   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.VIEW flag=335544320 cmp=ComponentInfo{com.miui.android.fashiongallery/com.miui.cw.feature.ui.dispatch.DispatchActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3609   userId=0   windowMode=1   baseIntent=Intent { act=android.intent.action.VIEW flag=268959744 cmp=ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixEditorActivity} }
+12-29 11:29:28.629  2275  2872 E ActivityManagerWrapper: getRecentTasks: mainTaskId=3581   userId=0   windowMode=1   baseIntent=Intent { act=android.settings.SETTINGS flag=268435456 cmp=ComponentInfo{com.android.settings/com.android.settings.MiuiSettings} }
+12-29 11:29:28.629  2275  2872 D WorldCirculate: getWorldCirculateInfo, taskInfo.baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.deskclock/.DeskClockTabActivity }, displayId=-1, but get Display failed
+12-29 11:29:28.630  2275  2872 D WorldCirculate: getWorldCirculateInfo, taskInfo.baseIntent=Intent { act=android.intent.action.VIEW dat=miglobal://wallpapercarousel/... flg=0x14000000 cmp=com.miui.android.fashiongallery/com.miui.cw.feature.ui.dispatch.DispatchActivity }, displayId=-1, but get Display failed
+12-29 11:29:28.637  1747  2837 D WindowManager: Starting window removed Window{a1c3598 u0 SnapshotStartingWindow for taskId=3617}
+12-29 11:29:28.638  1050  1791 E BufferQueueDebug: [Surface(name=a1c3598 SnapshotStartingWindow for taskId=3617#35998)/@0x1e751f1 - animation-leash of window_animation#36007](this:0xb4000074e6c48a50,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'Surface(name=a1c3598 SnapshotStartingWindow for taskId=3617#35998)/@0x1e751f1 - animation-leash of window_animation#36007'
+12-29 11:29:28.638  1050  1791 I BufferQueueDebug: [Surface(name=a1c3598 SnapshotStartingWindow for taskId=3617#35998)/@0x1e751f1 - animation-leash of window_animation#36007](this:0xb4000074e6c48a50,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1050:/system/bin/surfaceflinger)
+12-29 11:29:28.640  1747  1833 D DisplayModeDirectorImpl: use smart display refresh rate policy
+12-29 11:29:28.643  1747  1833 D DisplayModeDirectorImpl: use smart display refresh rate policy
+12-29 11:29:28.674  2275  2591 W com.miui.home: ApkAssets: Deleting an ApkAssets object '<empty> and /product/data-app/MIUICalculatorGlobal/MIUICalculatorGlobal.apk' with 1 weak references
+12-29 11:29:28.675  2275  2591 W com.miui.home: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~m2amB6c5kla_fDgExcmbZw==/com.miui.notes-9PHB1lUa3c9x0eVu6UbLjw==/base.apk' with 1 weak references
+12-29 11:29:28.676  2275  2591 W com.miui.home: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/RtMiCloudSDK/RtMiCloudSDK.apk' with 1 weak references
+12-29 11:29:28.676   940  1512 I android.hardware.graphics.composer@3.2-service: Sensor: notify citsensorservice to trigger cwb
+12-29 11:29:28.676  1354  2105 I libsensor-displayalgo: mframeBufferManager request
+12-29 11:29:28.676  1354  2108 I libsensor-frameBufferManager: request dump start
+12-29 11:29:28.676  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:28.677   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:28.677   940   964 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:28.677   940   964 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 1, (0,0,160,130), (160, 130), 3  
+12-29 11:29:28.677   940   964 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 0, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:28.677   940   964 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:28.677   940   964 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 1, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:28.677  1354  2108 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : first_time getDispDump Enable ret = 0
+12-29 11:29:28.677  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDump(), dpy 1, dst (160, 130), dump_point 1, release_fence -1
+12-29 11:29:28.677   940   940 D libcomposer_ext: DeviceImplAidl::syncPerform(14), client_handle: 1
+12-29 11:29:28.677   940   940 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDump()
+12-29 11:29:28.677   940   940 D libcomposer_ext: DeviceImplAidl::ParseGetDispDump(), dpy 1, dst (160, 130), dump_point 1
+12-29 11:29:28.677   940   940 I hwcomposer: [HWC] getDispDump(), dpy 1, (795,3,955,133), (160, 130), (1, 2), (-1), (-1), (0xb400007d5ca23f80)  
+12-29 11:29:28.677   940   940 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 1, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:28.677   940   940 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:28.677   940   940 I hwcomposer: [DISP_DUMP] setDumpBuf(), dpy(0), src(795, 3, 955, 133), dst(160, 130), (1, 2), -1, (-1), (0xb400007d5ca23f80)  
+12-29 11:29:28.677   940   940 I hwcomposer: [HWC] (0)fire a callback of refresh to SF[9]  
+12-29 11:29:28.682 28241 28241 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-29 11:29:28.683 28241 28241 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-29 11:29:28.684   940   940 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::NotifyDispDumpReady()
+12-29 11:29:28.684  1354  2105 D libcomposer_ext: ClientCallbackAidl::asyncPerform(15)
+12-29 11:29:28.684  1354  2105 D libcomposer_ext: ClientImplAidl::ParseNotifyDispDumpReady()
+12-29 11:29:28.704 28241 28241 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_mm
+12-29 11:29:28.704 28241 28241 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_mm-uncached
+12-29 11:29:28.704 28241 28241 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_svp_page-uncached
+12-29 11:29:28.704 28241 28241 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_prot_region
+12-29 11:29:28.704 28241 28241 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_wfd_page-uncached
+12-29 11:29:28.709  1354  2105 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:28.709   940   940 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:28.709   940   940 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:28.709   940   940 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 0, (0,0,160,130), (160, 130), 3  
+12-29 11:29:28.709   940   940 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 0, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:28.709  1354  2105 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : getDispDump_Disable ret = 0
+12-29 11:29:28.710  1354  2109 D libsensor-parseRGB: the value of RGB [72.975012 71.552928 70.086329], powPara: 1.447672
+12-29 11:29:28.778 28294  6221 W emon.lvoverseas: PerfMonitor async binderTransact :  time=1501ms interface=android.accounts.IAccountAuthenticator code=3
+12-29 11:29:28.780  1747  5167 I ActivityManager: Bring down service for removeConnection :ServiceRecord{1603b23 u0 com.lemon.lvoverseas/com.bytedance.android.push.depths.i18n.account.main.MainDepthsI18nAccountAuthenticatorService}
+12-29 11:29:28.786  1747  2143 I MiuiNetworkPolicy: updateUidState uid = 10318, uidState = 10
+12-29 11:29:28.788  1747  5167 D ActivityManager: call mServicesByInstanceName.put, ComponentName: ComponentInfo{com.lemon.lvoverseas/com.bytedance.android.push.depths.i18n.account.main.MainDepthsI18nAccountAuthenticatorService}, ServiceRecord: ServiceRecord{a9b728 u0 com.lemon.lvoverseas/com.bytedance.android.push.depths.i18n.account.main.MainDepthsI18nAccountAuthenticatorService}com.android.server.am.ActiveServices.bindServiceLocked:3711 com.android.server.am.ActivityManagerService.bindServiceInstance:14251 com.android.server.am.ActivityManagerService.bindServiceInstance:14208 android.app.ContextImpl.bindServiceCommon:2138 android.app.ContextImpl.bindServiceAsUser:2051 com.android.server.accounts.AccountManagerService$Session.bindToAuthenticator:5433 com.android.server.accounts.AccountManagerService$Session.bind:5191 com.android.server.accounts.AccountManagerService.getAuthToken:3241 android.accounts.IAccountManager$Stub.onTransact:709 com.android.server.accounts.AccountManagerService.onTransact:1133 android.os.Binder.execTransactInternal:1346 android.os.Binder.execTransact:1282 
+12-29 11:29:28.790  1747  2143 I MiuiNetworkPolicy: updateUidState uid = 10318, uidState = 6
+12-29 11:29:28.791  1747  5167 D ActivityManager: requestBind IntentBindRecord{8f645e6 CR com.lemon.lvoverseas/com.bytedance.android.push.depths.i18n.account.main.MainDepthsI18nAccountAuthenticatorService:act=android.accounts.AccountAuthenticator}: requested=false rebind=false
+12-29 11:29:28.793  1747  2010 I UsageStatsService: Event is not in quota! android.app.usage.UsageEvents$Event@e771dd4
+12-29 11:29:28.795  1747  2010 I UsageStatsService: Event is not in quota! android.app.usage.UsageEvents$Event@9c67b7d
+12-29 11:29:28.797  1747  1834 I WindowManager: StartingWindow exit animation finished, win = Window{a1c3598 u0 SnapshotStartingWindow for taskId=3617 EXITING} remove = true
+12-29 11:29:28.798  1747  1834 D WindowManager: setParent old=ActivityRecord{122b88a u0 com.miui.notes/.ui.NotesListActivity t3617},new=null,this window=Window{a1c3598 u0 SnapshotStartingWindow for taskId=3617},callers=com.android.server.wm.WindowContainer.removeChild:840 com.android.server.wm.ActivityRecord.removeChild:5301 com.android.server.wm.ActivityRecord.removeChild:470 com.android.server.wm.WindowContainer.removeImmediately:898 com.android.server.wm.WindowState.removeImmediately:2518 com.android.server.wm.WindowState.destroySurface:3634 
+12-29 11:29:28.798  1747  1834 D WindowManager: postWindowRemoveCleanupLocked: Removing startingWindow Window{a1c3598 u0 SnapshotStartingWindow for taskId=3617} from ActivityRecord{122b88a u0 com.miui.notes/.ui.NotesListActivity t3617} activity = ActivityRecord{122b88a u0 com.miui.notes/.ui.NotesListActivity t3617}
+12-29 11:29:28.801  1747  1833 D DisplayModeDirectorImpl: use smart display refresh rate policy
+12-29 11:29:28.808  1747  1833 D DisplayModeDirectorImpl: use smart display refresh rate policy
+12-29 11:29:28.820   949  1057 I HfLooper: sensor light = 87.987000 204433120585417
+12-29 11:29:28.822  1050  1050 I BufferQueueDebug: [Surface(name=a1c3598 SnapshotStartingWindow for taskId=3617#35998)/@0x1e751f1 - animation-leash of window_animation#36007](this:0xb4000074e6c48a50,id:-1,api:0,p:-1,c:1050) onDestructor()
+12-29 11:29:28.854  1747  2144 E WifiDataStall: Ignore this poll. newStats: null txLinkSpeedMbps: 480 rxLinkSpeedMbps: 480 rssi: -51 connectionCapabilities: com.android.server.wifi.WifiNative$ConnectionCapabilities@ea8b5dc
+12-29 11:29:28.854  1747  2144 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-29 11:29:28.855  1747  2144 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-29 11:29:28.855  1747  2144 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-29 11:29:28.865  1050  1050 I BufferQueueProducer: [FramebufferSurface](this:0xb4000075b766d8d0,id:-1,api:1,p:1050,c:1050) queueBuffer: fps=40.93 dur=1001.65 max=394.91 min=6.75
+12-29 11:29:28.875  1333  2194 D AALLightSensor: oldLux=85 [SA:-1 LA:-1] newLux=85 (oriLux: 88)
+12-29 11:29:28.882   940  1512 I android.hardware.graphics.composer@3.2-service: Sensor: notify citsensorservice to trigger cwb
+12-29 11:29:28.882  1354  2105 I libsensor-displayalgo: mframeBufferManager request
+12-29 11:29:28.882  1354  2108 I libsensor-frameBufferManager: request dump start
+12-29 11:29:28.883  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:28.883   940   940 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:28.883   940   940 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:28.883   940   940 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 1, (0,0,160,130), (160, 130), 3  
+12-29 11:29:28.883   940   940 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 0, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:28.883   940   940 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:28.883   940   940 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 1, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:28.883  1354  2108 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : first_time getDispDump Enable ret = 0
+12-29 11:29:28.883  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDump(), dpy 1, dst (160, 130), dump_point 1, release_fence -1
+12-29 11:29:28.883   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(14), client_handle: 1
+12-29 11:29:28.883   940   964 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDump()
+12-29 11:29:28.883   940   964 D libcomposer_ext: DeviceImplAidl::ParseGetDispDump(), dpy 1, dst (160, 130), dump_point 1
+12-29 11:29:28.883   940   964 I hwcomposer: [HWC] getDispDump(), dpy 1, (795,3,955,133), (160, 130), (1, 2), (-1), (-1), (0xb400007d5ca24840)  
+12-29 11:29:28.883   976  1047 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:182709
+12-29 11:29:28.883   940   964 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 1, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:28.883   940   964 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:28.883   976  1047 I libPowerHal: [perfLockRel] hdl:182709, idx:2
+12-29 11:29:28.883   940   964 I hwcomposer: [DISP_DUMP] setDumpBuf(), dpy(0), src(795, 3, 955, 133), dst(160, 130), (1, 2), -1, (-1), (0xb400007d5ca24840)  
+12-29 11:29:28.883   940   964 I hwcomposer: [HWC] (0)fire a callback of refresh to SF[9]  
+12-29 11:29:28.883   976  1047 I libPowerHal: [unsetGPUFreq] current min:0, max:0; scn_gpu_min:0, scn_gpu_max:-1; scn_gpu_min(HL):-1, scn_gpu_max(HL):-1
+12-29 11:29:28.883   976  1047 I libPowerHal: system_server: set gpu opp level: 35
+12-29 11:29:28.883   976  1047 I libPowerHal: system_server: set gpu opp level max: 0
+12-29 11:29:28.884   976  1047 I libPowerHal: [setGPUFreq] Soft min/max = (35, 0); Hard min/max = (35, 0)
+12-29 11:29:28.884   976  1047 I libPowerHal: [setGPUFreq] final min/max = (35, 0)
+12-29 11:29:28.884   976  1047 I libPowerHal: system_server: set gpu opp level: 35
+12-29 11:29:28.884   976  1047 I libPowerHal: system_server: set gpu opp level max: 0
+12-29 11:29:28.884   976  1047 I libPowerHal: [PD] system_server nxs 1 update cmd:814000 param:7 cmdint:8470528 bgCmd:8470528
+12-29 11:29:28.884 28241 28241 W RefBase : RefBase: Explicit destruction, weak count = 0 (in 0x70a99d0660). Use sp<> to manage this object.
+12-29 11:29:28.887 28241 28241 D RefBase :   #00 pc 0000000000105980  /apex/com.android.runtime/lib64/bionic/libc.so (__cxa_finalize+144) (BuildId: 84a42637b3a421b801818f5793418fca)
+12-29 11:29:28.888 28241 28241 D RefBase :   #01 pc 00000000000f7b28  /apex/com.android.runtime/lib64/bionic/libc.so (exit+24) (BuildId: 84a42637b3a421b801818f5793418fca)
+12-29 11:29:28.888 28241 28241 D RefBase :   #02 pc 000000000008c79c  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+108) (BuildId: 84a42637b3a421b801818f5793418fca)
+12-29 11:29:28.891   940   964 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::NotifyDispDumpReady()
+12-29 11:29:28.891  1354  2105 D libcomposer_ext: ClientCallbackAidl::asyncPerform(15)
+12-29 11:29:28.891  1354  2105 D libcomposer_ext: ClientImplAidl::ParseNotifyDispDumpReady()
+12-29 11:29:28.892   976  1047 I libPowerHal: [setDvfsrcDevFreqOpp] opp:1, freq:4212000000
+12-29 11:29:28.893   976  1047 I libPowerHal: [PD] system_server update cmd:1000000 param:1
+12-29 11:29:28.912 27813 27858 I appium  : AppiumResponse: {"sessionId":"ecce82b5-a2c3-4743-9a3c-69fa27106a65","value":"iVBORw0KGgoAAAANSUhEUgAABMQAAAqYCAYAAACvQ2orAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13VFTX/j7+Z6S3QVCKqBQRrAgRFUGCit3E3mOJGo03GsUWNeZeS6Leb649ligaS+wFFTU2FImxEcWGoqCAGlRAihSFgUF+f/DjfBhmBgYZmvO81spazml7j0zkzHP2fm8RgHwQERERERE…
+12-29 11:29:28.916  1354  2105 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:28.916   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:28.916   940   964 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:28.916   940   964 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 0, (0,0,160,130), (160, 130), 3  
+12-29 11:29:28.916   940   964 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 0, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:28.917  1354  2105 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : getDispDump_Disable ret = 0
+12-29 11:29:28.918  1354  2109 D libsensor-parseRGB: the value of RGB [72.975012 71.552928 70.086329], powPara: 1.447672
+12-29 11:29:29.000 20871 17881 D MiuiFastConnectService: stopBleScan: scanning: true
+12-29 11:29:29.000 20871 17881 D BluetoothAdapter: isLeEnabled(): ON
+12-29 11:29:29.003 15789 15921 I AppScanStats: BLE_SCAN_RESULT_RECEIVED[3]reportBleScanResults=0
+12-29 11:29:29.003 15789 15921 I AppScanStats: BLE_SCAN_STATE_CHANGED[3]reportBleScanStopped=false
+12-29 11:29:29.004 15789 15921 I bt_btif : get_profile_interface: get_profile_interface: id = activity_attribution
+12-29 11:29:29.004 15789 15858 I BtGatt.ScanManager: msg.what = MSG_STOP_BLE_SCAN, msg.arg1 = None
+12-29 11:29:29.004 15789 15921 E bt_stack: [ERROR:com_android_bluetooth_btservice_ActivityAttribution.cpp(172)] Failed to get ActivityAttribution Interface
+12-29 11:29:29.004 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.004 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.004 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.005 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.005 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.006 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.007 15789 15921 I bt_stack: [INFO:le_scanning_manager.cc(164)] Unregister in shim layer, scanner_id:3
+12-29 11:29:29.012  7352  7352 I adbd    : adbd service requested 'shell,v2,raw:dumpsys activity activities'
+12-29 11:29:29.031  1747  5167 D ActivityManager: getProcessesInErrorState callingUid=10318, CallingPid=28294
+12-29 11:29:29.034  1235  1439 D connsyslogger: idx=0 Bootup Log: 2 log files! filecount=3 
+12-29 11:29:29.034  1235  1439 D connsyslogger: idx=1 Bootup Log: 2 log files! filecount=3 
+12-29 11:29:29.036  1235  1437 I connsyslogger: thrLogWriter: LogBuf=230.226562KB,idx=0
+12-29 11:29:29.037  1747  4967 D MessageMonitor: Dump Looper message took 0ms
+12-29 11:29:29.044   976  1047 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:182711
+12-29 11:29:29.044   976  1047 I libPowerHal: [perfLockRel] hdl:182711, idx:1
+12-29 11:29:29.044   976  1047 I libPowerHal: [setClusterFreq]  set cpu_ctrl cpufreq: -1 -1 -1 -1 
+12-29 11:29:29.044   976  1047 I libPowerHal: [PD] MTKPOWER_HINT_PACK_SWITCH nxs 1 update cmd:1408300 param:40 cmdint:21005056 bgCmd:8470528
+12-29 11:29:29.045   976  1047 I libPowerHal: [setDvfsrcDevFreqOpp] opp:2, freq:4212000000
+12-29 11:29:29.045   976  1047 I libPowerHal: [PD] MTKPOWER_HINT_PACK_SWITCH update cmd:1000000 param:2
+12-29 11:29:29.050  1747  1833 W AccessibilityWindowsPopulator: Windows change within in 2 frames continuously over 500 ms and notify windows changed immediately
+12-29 11:29:29.067  1747  5167 D ActivityManager: getProcessesInErrorState callingUid=10329, CallingPid=6196
+12-29 11:29:29.068 20871 17881 D MiuiFastConnectService: handleMessage: MSG_START_BLE_SCAN mode: 4
+12-29 11:29:29.072 20871 17881 D BluetoothAdapter: isLeEnabled(): ON
+12-29 11:29:29.076 15789 15921 I bt_stack: [INFO:le_scanning_manager.cc(157)] RegisterScanner in shim layer
+12-29 11:29:29.078 20871 17441 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=3 mScannerId=0
+12-29 11:29:29.086   940  1512 I android.hardware.graphics.composer@3.2-service: Sensor: notify citsensorservice to trigger cwb
+12-29 11:29:29.087  1354  2105 I libsensor-displayalgo: mframeBufferManager request
+12-29 11:29:29.087  1354  2108 I libsensor-frameBufferManager: request dump start
+12-29 11:29:29.087  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:29.088   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:29.088   940   964 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:29.088   940   964 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 1, (0,0,160,130), (160, 130), 3  
+12-29 11:29:29.088   940   964 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 0, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:29.088  7352  7352 I adbd    : adbd service requested 'shell,v2,raw:dumpsys meminfo com.miui.notes'
+12-29 11:29:29.088   940   964 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:29.088   940   964 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 1, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:29.088  1354  2108 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : first_time getDispDump Enable ret = 0
+12-29 11:29:29.088  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDump(), dpy 1, dst (160, 130), dump_point 1, release_fence -1
+12-29 11:29:29.088   940   940 D libcomposer_ext: DeviceImplAidl::syncPerform(14), client_handle: 1
+12-29 11:29:29.088   940   940 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDump()
+12-29 11:29:29.088   940   940 D libcomposer_ext: DeviceImplAidl::ParseGetDispDump(), dpy 1, dst (160, 130), dump_point 1
+12-29 11:29:29.088   940   940 I hwcomposer: [HWC] getDispDump(), dpy 1, (795,3,955,133), (160, 130), (1, 2), (-1), (-1), (0xb400007d5ca22040)  
+12-29 11:29:29.088   940   940 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 1, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:29.088   940   940 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:29.088   940   940 I hwcomposer: [DISP_DUMP] setDumpBuf(), dpy(0), src(795, 3, 955, 133), dst(160, 130), (1, 2), -1, (-1), (0xb400007d5ca22040)  
+12-29 11:29:29.089   940   940 I hwcomposer: [HWC] (0)fire a callback of refresh to SF[9]  
+12-29 11:29:29.090 15789 15921 E BluetoothUtils: Permission denial: Need ACCESS_FINE_LOCATION permission to get scan results
+12-29 11:29:29.093   940   940 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::NotifyDispDumpReady()
+12-29 11:29:29.094 15789 15921 I AppScanStats: BLE_SCAN_STATE_CHANGED[3]reportBleScanStarted=false
+12-29 11:29:29.094 15789 15921 I bt_btif : get_profile_interface: get_profile_interface: id = activity_attribution
+12-29 11:29:29.094 15789 15921 E bt_stack: [ERROR:com_android_bluetooth_btservice_ActivityAttribution.cpp(172)] Failed to get ActivityAttribution Interface
+12-29 11:29:29.095  1354  2105 D libcomposer_ext: ClientCallbackAidl::asyncPerform(15)
+12-29 11:29:29.095   949  1057 I HfLooper: sensor light = 87.987000 204433395609969
+12-29 11:29:29.095  1354  2105 D libcomposer_ext: ClientImplAidl::ParseNotifyDispDumpReady()
+12-29 11:29:29.096 15789 15858 I BtGatt.ScanManager: msg.what = MSG_RECORD_CALLER, msg.arg1 = None
+12-29 11:29:29.097 15789 15858 I BtGatt.ScanManager: msg.what = MSG_START_BLE_SCAN, msg.arg1 = None
+12-29 11:29:29.097 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(270)] ScanFilterEnable in shim layer
+12-29 11:29:29.099 15789 15858 D BtGatt.ScanManager: configureScanFilters rssiThreshold: -60, 15
+12-29 11:29:29.099 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.099 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.100 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.101 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.102 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.103 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.104 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.104 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.105 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.106 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.106 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.108 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.120  1354  2105 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:29.120   940   940 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:29.121   940   940 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:29.121   940   940 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 0, (0,0,160,130), (160, 130), 3  
+12-29 11:29:29.121   940   940 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 0, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:29.121  1354  2105 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : getDispDump_Disable ret = 0
+12-29 11:29:29.126  1354  2109 D libsensor-parseRGB: the value of RGB [72.975012 71.552928 70.086329], powPara: 1.447672
+12-29 11:29:29.148  1747  2837 D GreezeManager: notify dump uid 10280 pid 24396
+12-29 11:29:29.167 24396 24917 I com.miui.notes: Explicit concurrent mark compact GC freed 804KB AllocSpace bytes, 1(20KB) LOS objects, 58% free, 4404KB/10MB, paused 54us,938us total 17.686ms
+12-29 11:29:29.211  1354  2113 I libsensor-displayalgo: Write:the value of channelCali ALS:697.9,IR:5.8,scales:1.000000, hsv: -1.000000
+12-29 11:29:29.229  7352  7352 I adbd    : adbd service requested 'shell,v2,raw:top -b -n 1'
+12-29 11:29:29.274  1747  2567 D SLM-SRV-SLAService: checktemp temperature = 38026 temperature_average = 37566 isPerformanceMode = false thermal_enable_slm = true
+12-29 11:29:29.289   940  1512 I android.hardware.graphics.composer@3.2-service: Sensor: notify citsensorservice to trigger cwb
+12-29 11:29:29.290  1354  2105 I libsensor-displayalgo: mframeBufferManager request
+12-29 11:29:29.290  1354  2108 I libsensor-frameBufferManager: request dump start
+12-29 11:29:29.290  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:29.290   940   940 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:29.290   940   940 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:29.290   940   940 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 1, (0,0,160,130), (160, 130), 3  
+12-29 11:29:29.290   940   940 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 0, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:29.290   940   940 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:29.290   940   940 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 1, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:29.291  1354  2108 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : first_time getDispDump Enable ret = 0
+12-29 11:29:29.291  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDump(), dpy 1, dst (160, 130), dump_point 1, release_fence -1
+12-29 11:29:29.291   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(14), client_handle: 1
+12-29 11:29:29.291   940   964 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDump()
+12-29 11:29:29.291   940   964 D libcomposer_ext: DeviceImplAidl::ParseGetDispDump(), dpy 1, dst (160, 130), dump_point 1
+12-29 11:29:29.291   940   964 I hwcomposer: [HWC] getDispDump(), dpy 1, (795,3,955,133), (160, 130), (1, 2), (-1), (-1), (0xb400007d5ca24840)  
+12-29 11:29:29.291   940   964 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 1, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:29.291   940   964 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:29.291   940   964 I hwcomposer: [DISP_DUMP] setDumpBuf(), dpy(0), src(795, 3, 955, 133), dst(160, 130), (1, 2), -1, (-1), (0xb400007d5ca24840)  
+12-29 11:29:29.292   940   964 I hwcomposer: [HWC] (0)fire a callback of refresh to SF[9]  
+12-29 11:29:29.298   940   964 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::NotifyDispDumpReady()
+12-29 11:29:29.298  1354  2105 D libcomposer_ext: ClientCallbackAidl::asyncPerform(15)
+12-29 11:29:29.298  1354  2105 D libcomposer_ext: ClientImplAidl::ParseNotifyDispDumpReady()
+12-29 11:29:29.305  1235  1435 D connsyslogger: SD_LOG_ROOT is /data/debuglogger/connsyslog/fw.
+12-29 11:29:29.305  1235  1435 D connsyslogger: systemReady:1
+12-29 11:29:29.323  1354  2105 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:29.324   940   940 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:29.325   940   940 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:29.325   940   940 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 0, (0,0,160,130), (160, 130), 3  
+12-29 11:29:29.326   940   940 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 0, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:29.326  1354  2105 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : getDispDump_Disable ret = 0
+12-29 11:29:29.328  1354  2109 D libsensor-parseRGB: the value of RGB [72.975012 71.552928 70.086329], powPara: 1.447672
+12-29 11:29:29.340  2545  2680 D SoScUtils: monitorTransitionFinished transition:android.os.BinderProxy@9cf1bae transaction: android.view.SurfaceControl$Transaction@a38d5f8 mRequestCloseTransition:null mRequestOpenTransition:null mPairsOpenTransition:null mPairsOpenTransitionNull:null mRequestOpenTriggerTask:-1 mRequestCloseTriggerTask:-1 mOrientationTransition: null mMainStartingTask:-1 mSideStartingTask:-1
+12-29 11:29:29.345  1747  2214 I DisplayModeDirectorImpl: SmartDisplayPolicyEnd
+12-29 11:29:29.347  1050  1050 I BufferQueueDebug: [SnapshotStartingWindow for taskId=3617#35999](this:0xb4000074e7e54a50,id:-1,api:0,p:-1,c:1050) onDestructor()
+12-29 11:29:29.356  1747  1833 I SmartPower: com.miui.calculator/10278(20288): visible->invisible(2465ms) R(become invisible) adj=200.
+12-29 11:29:29.356  1747  1833 I SmartPower: com.miui.calculator/10278(20288): invisible->background(1ms) R(become background) adj=200.
+12-29 11:29:29.356  1747  1833 I PowerHalWrapper: amsBoostNotify pid:20288,activity:com.miui.calculator.cal.CalculatorActivity, package:com.miui.calculator, mProcessCreatePackio.appium.settings 
+12-29 11:29:29.356  1747  1833 I PowerHalWrapper: state: 0 
+12-29 11:29:29.357  2545  2680 D MiuiFullScreenTaskRepository: addOrUpdateFullScreenTaskInfo taskId=3616, topActivity=ComponentInfo{com.miui.calculator/com.miui.calculator.cal.CalculatorActivity}
+12-29 11:29:29.357  1747  1833 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.miui.calculator/com.miui.calculator.cal.CalculatorActivity pid=20288 state:0
+12-29 11:29:29.357   968   968 I vendor.mediatek.hardware.mtkpower_applist-service.mediatek: packName: com.miui.calculator actName: com.miui.calculator.cal.CalculatorActivity pid: 20288 uid: 10278 state: 0
+12-29 11:29:29.357  1747  1833 I PowerHalWrapper: amsBoostNotify AMS_BOOST_PROCESS_CREATE_BOOST:false 
+12-29 11:29:29.357   968   968 I MTK_APPList: [notifyAPPstate] com.miui.calculator/com.miui.calculator.cal.CalculatorActivity, pid=20288, uid=10278, state:PAUSED, fps:-1, win:0
+12-29 11:29:29.357   968   968 I MTK_APPList: [notifyAPPstate] multi_resumed_app_count: 1
+12-29 11:29:29.357   968   968 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.miui.notes/com.miui.notes.ui.NotesListActivity, pid:24396, fps:-1, isMultiWindow:0
+12-29 11:29:29.357   968   968 I MTK_APPList: [getForegroundAPPCount] 1
+12-29 11:29:29.357   968   968 I MTK_APPList: [notifyNetdUID] 10280
+12-29 11:29:29.359   968   968 I MTK_APPList: [notifyPID] 24396
+12-29 11:29:29.359   976  1047 I libPowerHal: [perfSetSysInfo] pid type:24, 24396
+12-29 11:29:29.361  1050  1050 I BufferQueueDebug: [b95acc ActivityRecordInputSink com.miui.calculator/.cal.CalculatorActivity#35994](this:0xb4000074e6bb9a50,id:-1,api:0,p:-1,c:1050) onDestructor()
+12-29 11:29:29.361  1050  1050 I BufferQueueDebug: [a1c3598 SnapshotStartingWindow for taskId=3617#35998](this:0xb4000074e7e51a50,id:-1,api:0,p:-1,c:1050) onDestructor()
+12-29 11:29:29.361  1050  1050 I BufferQueueDebug: [Transition Root #2553: Task=3617#36003](this:0xb4000074e88b2a50,id:-1,api:0,p:-1,c:1050) onDestructor()
+12-29 11:29:29.364  1747  2143 I MiuiNetworkPolicy: updateUidState uid = 10278, uidState = 15
+12-29 11:29:29.370   949  1057 I HfLooper: sensor light = 87.987000 204433670603906
+12-29 11:29:29.377 20288 20288 D BLASTBufferQueue: [VRI[CalculatorActivity]#14](f:0,a:2) destructor()
+12-29 11:29:29.378  1050  1791 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-29 11:29:29.378 20288 20288 D BufferQueueConsumer: [VRI[CalculatorActivity]#14(BLAST Consumer)14](id:4f400000000e,api:0,p:-1,c:20288) disconnect
+12-29 11:29:29.380 20288 20288 D CalculatorTabActivity: onTrimMemory => 20
+12-29 11:29:29.385  1747  2837 W PresentationStatsEventLogger: Shouldn't be logging AutofillPresentationEventReported again for same event
+12-29 11:29:29.397 20288 20288 D HistoriesRepository: saveHistories: {"state":2,"storeResults":[{"exp":"59+26","result":"85","wf":"","ih":true,"is":true,"si":6,"time":1792629386794,"id":"65bb320"},{"exp":"85÷2","result":"42.5","wf":"","ih":true,"is":true,"si":5,"time":1792629389028,"id":"5f34d9"},{"exp":"33+26+26","result":"85","wf":"","ih":true,"is":true,"si":9,"time":1792631467444,"id":"379ce9e"},{"exp":"85÷2","result":"42.5","wf":"","ih":true,"is":true,"si":5,"time":1792633714389,"id":"4054d7f"},{"exp":"1,200+2,000-1,200+1,200+(-800-500)","result":"1,900","wf":"","ih":true,"is":true,"si":35,"time":1792673311310,"id":"318e14c"},{"exp":"4,000","result":"4,000","wf":"","ih":true,"is":true,"si":6,"time":1792673362176,"id":"3054595"},{"exp":"24,000+2,400+2,400","result":"28,800","wf":"","ih":true,"is":true,"si":19,"time":1792673377523,"id":"ab036aa"},{"exp":"100+40+20","result":"160","wf":"","ih":true,"is":true,"si":10,"time":1792676871887,"id":"f2b429b"},{"exp":"160+8","result":"168","wf":"","ih":true,"is":true,"si":6,"time":1792676916630,"id":"298c638"},{"exp":"168-15","result":"153","wf":"","ih":true,"is":true,"si":7,"time":1792676925520,"id":"ec1a611"},{"exp":"153-25","result":"128","wf":"","ih":true,"is":true,"si":7,"time":1792676948903,"id":"b331376"},{"exp":"550+800+500","result":"1,850","wf":"","ih":true,"is":true,"si":12,"time":1792678688299,"id":"7f16d77"},{"exp":"25+7","result":"32","wf":"","ih":true,"is":true,"si":5,"time":1792678874405,"id":"2300de4"},{"exp":"32+25+140","result":"197","wf":"","ih":true,"is":true,"si":10,"time":1792678881021,"id":"509924d"},{"exp":"2,000+240+418+637+7,236","result":"10,531","wf":"","ih":true,"is":true,"si":24,"time":1792690427936,"id":"434f102"},{"exp":"10,531÷2","result":"5,265.5","wf":"","ih":true,"is":true,"si":9,"time":1792690436519,"id":"5856a13"},{"exp":"7,236","result":"7,236","wf":"","ih":true,"is":true,"si":6,"time":1792690597243,"id":"dd22450"},{"exp":"13+15+45+9+22","result":"104","wf":"","ih":true,"is":true,"si":14,"time":1792690822678,"id":"f6a0649"},{"exp":"104×1.5","result":"156","wf":"","ih":true,"is":true,"si":8,"time":1792690824928,"id":"3851b4e"},{"exp":"57+30+140+2","result":"229","wf":"","ih":true,"is":true,"si":12,"time":1792690866331,"id":"a52946f"},{"exp":"227+25","result":"252","wf":"","ih":true,"is":true,"si":7,"time":1792690873718,"id":"b3d357c"},{"exp":"150+150+144","result":"444","wf":"","ih":true,"is":true,"si":12,"time":1792690968223,"id":"943be05"},{"exp":"444+20","result":"464","wf":"","ih":true,"is":true,"si":7,"time":1792690980767,"id":"29b9e5a"},{"exp":"11.5","result":"11.5","wf":"","ih":true,"is":true,"si":5,"time":1792693257508,"id":"a1e088b"},{"exp":"162-50","result":"112","wf":"","ih":true,"is":true,"si":7,"time":1792767317590,"id":"be62d68"},{"exp":"50+62","result":"112","wf":"","ih":true,"is":true,"si":6,"time":1792784187648,"id":"9473581"},{"exp":"112÷2","result":"56","wf":"","ih":true,"is":true,"si":6,"time":1792784189337,"id":"8654626"},{"exp":"112÷3","result":"37.33333333333333333","wf":"","ih":true,"is":true,"si":6,"time":1792784206093,"id":"5e2a267"},{"exp":"54+35","result":"89","wf":"","ih":true,"is":true,"si":6,"time":1792815218347,"id":"1a4b814"},{"exp":"89-22","result":"67","wf":"","ih":true,"is":true,"si":6,"time":1792815220233,"id":"6b0a8bd"},{"exp":"67-19","result":"48","wf":"","ih":true,"is":true,"si":6,"time":1792815287328,"id":"bcf9eb2"},{"exp":"48-15","result":"33","wf":"","ih":true,"is":true,"si":6,"time":1792815292580,"id":"96cfe03"},{"exp":"67-33","result":"34","wf":"","ih":true,"is":true,"si":6,"time":1792815307441,"id":"21f4180"},{"exp":"60","result":"60","wf":"","ih":true,"is":true,"si":3,"time":1792815397512,"id":"64413b9"},{"exp":"60-33","result":"27","wf":"","ih":true,"is":true,"si":6,"time":1792815402887,"id":"314f3fe"},{"exp":"19+7.50","result":"26.5","wf":"","ih":true,"is":true,"si":8,"time":1792815417785,"id":"6b7775f"},{"exp":"60-26.5","result":"33.5","wf":"","ih":true,"is":true,"si":8,"time":1792815427015,"id":"4f6f5ac"},{"exp":"15÷2","result":"7.5","wf":"","ih":true,"is":true,"si":5,"time":17928176398
+12-29 11:29:29.398 20288 20288 D CalculatorTabActivity: onStop: com.miui.calculator.cal.CalculatorActivity@49f6f29, task: 3616
+12-29 11:29:29.398 20906 17909 D MiuiFastConnectService: stopBleScan: scanning: true
+12-29 11:29:29.398 20906 17909 D BluetoothAdapter: isLeEnabled(): ON
+12-29 11:29:29.400 15789 15921 I AppScanStats: BLE_SCAN_RESULT_RECEIVED[2]reportBleScanResults=0
+12-29 11:29:29.400 15789 15921 I AppScanStats: BLE_SCAN_STATE_CHANGED[2]reportBleScanStopped=false
+12-29 11:29:29.400 15789 15921 I bt_btif : get_profile_interface: get_profile_interface: id = activity_attribution
+12-29 11:29:29.400 15789 15858 I BtGatt.ScanManager: msg.what = MSG_STOP_BLE_SCAN, msg.arg1 = None
+12-29 11:29:29.400 15789 15921 E bt_stack: [ERROR:com_android_bluetooth_btservice_ActivityAttribution.cpp(172)] Failed to get ActivityAttribution Interface
+12-29 11:29:29.400 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.401 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.401 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.402 15789 15921 I bt_stack: [INFO:le_scanning_manager.cc(164)] Unregister in shim layer, scanner_id:2
+12-29 11:29:29.402 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.402 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.404 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.409  1747  1831 D Aurogon :  uid = 10278 switch to BG
+12-29 11:29:29.409  1747  2192 D isUidValid: uid = 10278
+12-29 11:29:29.409  6094  6153 D ProcessObserverV10: onForegroundActivitiesChanged:pid = 20288,activity-uid=10278,foregroundActivities=false
+12-29 11:29:29.410 12101 12139 D ProcessObserverV10: onForegroundActivitiesChanged:pid = 20288,activity-uid=10278,foregroundActivities=false
+12-29 11:29:29.423  1050  1050 I BufferQueueDebug: [com.miui.calculator/com.miui.calculator.cal.CalculatorActivity#35995](this:0xb4000074e8423a50,id:-1,api:0,p:-1,c:1050) onDestructor()
+12-29 11:29:29.444 15789 15836 I bt_shim_scanner: handle_remote_properties: handle_remote_properties Update device_type=0x2 addr_type=0x1
+12-29 11:29:29.445 20871 17441 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:29.446 20906 16815 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:29.446 20906 21031 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:29.447 20906 21031 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:29.447 20871  7425 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:29.447 20871 17340 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:29.448 20871 17441 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:29.448 20906 21031 D com.android.bluetooth.ble.app.j1: setScanedData: Name: nulladdress: XX:XX:XX:XX:AC:D1
+12-29 11:29:29.463 20906 17909 D MiuiFastConnectService: handleMessage: MSG_START_BLE_SCAN mode: 4
+12-29 11:29:29.468 20906 17909 D BluetoothAdapter: isLeEnabled(): ON
+12-29 11:29:29.473 15789 15921 I bt_stack: [INFO:le_scanning_manager.cc(157)] RegisterScanner in shim layer
+12-29 11:29:29.475 20906 21031 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+12-29 11:29:29.484 15789 15921 I AppScanStats: BLE_SCAN_STATE_CHANGED[2]reportBleScanStarted=false
+12-29 11:29:29.485 15789 15921 I bt_btif : get_profile_interface: get_profile_interface: id = activity_attribution
+12-29 11:29:29.485 15789 15858 I BtGatt.ScanManager: msg.what = MSG_RECORD_CALLER, msg.arg1 = None
+12-29 11:29:29.485 15789 15858 I BtGatt.ScanManager: msg.what = MSG_START_BLE_SCAN, msg.arg1 = None
+12-29 11:29:29.485 15789 15921 E bt_stack: [ERROR:com_android_bluetooth_btservice_ActivityAttribution.cpp(172)] Failed to get ActivityAttribution Interface
+12-29 11:29:29.485 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(270)] ScanFilterEnable in shim layer
+12-29 11:29:29.486 15789 15858 D BtGatt.ScanManager: configureScanFilters rssiThreshold: -60, 15
+12-29 11:29:29.487 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.487 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.488 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.488 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.489 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.490 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.491 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.492 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.493 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.494 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.496 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(245)] ScanFilterAdd in shim layer
+12-29 11:29:29.498 15789 15858 I bt_stack: [INFO:le_scanning_manager.cc(206)] ScanFilterParamSetup in shim layer
+12-29 11:29:29.501   940  1524 I hwcomposer: [HWC] (0)fire a callback of refresh to SF[4]  
+12-29 11:29:29.505  2545  2545 D ArtChoreographerMonitor: invoke error.
+12-29 11:29:29.511   968   993 I libPerfCtl: xgfGetFPS pid:20288 fps:-1
+12-29 11:29:29.511   968   993 I libPerfCtl: xgfGetFPS pid:24396 fps:-1
+12-29 11:29:29.514   940   940 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:103.949402,dur:1038.97,max:88.63,min:4.16  
+12-29 11:29:29.515   940  1512 I android.hardware.graphics.composer@3.2-service: Sensor: notify citsensorservice to trigger cwb
+12-29 11:29:29.516  1354  2105 I libsensor-displayalgo: mframeBufferManager request
+12-29 11:29:29.517  1354  2108 I libsensor-frameBufferManager: request dump start
+12-29 11:29:29.517  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:29.518   940   940 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:29.518   940   940 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:29.518   940   940 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 1, (0,0,160,130), (160, 130), 3  
+12-29 11:29:29.519   940   940 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 0, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:29.519   940   940 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:29.519   940   940 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 1, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:29.519  1354  2108 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : first_time getDispDump Enable ret = 0
+12-29 11:29:29.519  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDump(), dpy 1, dst (160, 130), dump_point 1, release_fence -1
+12-29 11:29:29.520   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(14), client_handle: 1
+12-29 11:29:29.520   940   964 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDump()
+12-29 11:29:29.520   940   964 D libcomposer_ext: DeviceImplAidl::ParseGetDispDump(), dpy 1, dst (160, 130), dump_point 1
+12-29 11:29:29.520   940   964 I hwcomposer: [HWC] getDispDump(), dpy 1, (795,3,955,133), (160, 130), (1, 2), (-1), (-1), (0xb400007d5ca24840)  
+12-29 11:29:29.520   940   964 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 1, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:29.520   940   964 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:29.520   940   964 I hwcomposer: [DISP_DUMP] setDumpBuf(), dpy(0), src(795, 3, 955, 133), dst(160, 130), (1, 2), -1, (-1), (0xb400007d5ca24840)  
+12-29 11:29:29.520   940   964 I hwcomposer: [HWC] (0)fire a callback of refresh to SF[9]  
+12-29 11:29:29.530   940   964 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::NotifyDispDumpReady()
+12-29 11:29:29.531  1354  2105 D libcomposer_ext: ClientCallbackAidl::asyncPerform(15)
+12-29 11:29:29.531  1354  2105 D libcomposer_ext: ClientImplAidl::ParseNotifyDispDumpReady()
+12-29 11:29:29.533  1747  2685 D ActivityManager: getProcessesInErrorState callingUid=10318, CallingPid=28294
+12-29 11:29:29.556  1354  2105 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:29.557   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:29.557   940   964 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:29.557   940   964 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 0, (0,0,160,130), (160, 130), 3  
+12-29 11:29:29.557   940   964 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 0, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:29.557  1354  2105 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : getDispDump_Disable ret = 0
+12-29 11:29:29.559  1354  2109 D libsensor-parseRGB: the value of RGB [72.975012 71.552928 70.086329], powPara: 1.447672
+12-29 11:29:29.569  1747  2685 D ActivityManager: getProcessesInErrorState callingUid=10329, CallingPid=6196
+12-29 11:29:29.600   940  1524 I hwcomposer: [HWC] (0)fire a callback of refresh to SF[4]  
+12-29 11:29:29.618  1330  1459 E mtk_storageproxyd: ipc-trustonic: ipc_trustonic_connect: retry left 9
+12-29 11:29:29.620  1330  1459 E mtk_storageproxyd: ipc-trustonic: ipc_trustonic_connect: Unable to resolve family name (-12)
+12-29 11:29:29.648   949  1057 I HfLooper: sensor light = 87.987000 204433945064142
+12-29 11:29:29.667  1050  1050 W SurfaceFlingerInspector: Slow frame composition: RegionSampling for 4627039422300187648 prepareFrame took 51 ms
+12-29 11:29:29.710  1747  2212 I SmartPower: com.google.android.gms/10149(18827): background->idle(3003ms) R(service destroy com.google.android.gms/.games.chimera.GamesAsyncServiceProxy) adj=100.
+12-29 11:29:29.765   940  1512 I android.hardware.graphics.composer@3.2-service: Sensor: notify citsensorservice to trigger cwb
+12-29 11:29:29.766  1354  2105 I libsensor-displayalgo: mframeBufferManager request
+12-29 11:29:29.766  1354  2108 I libsensor-frameBufferManager: request dump start
+12-29 11:29:29.766  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:29.767   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:29.767   940   964 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:29.767   940   964 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 1, (0,0,160,130), (160, 130), 3  
+12-29 11:29:29.768   940   964 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 0, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:29.768   940   964 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:29.768   940   964 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 1, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:29.768  1354  2108 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : first_time getDispDump Enable ret = 0
+12-29 11:29:29.768  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDump(), dpy 1, dst (160, 130), dump_point 1, release_fence -1
+12-29 11:29:29.769   940   940 D libcomposer_ext: DeviceImplAidl::syncPerform(14), client_handle: 1
+12-29 11:29:29.769   940   940 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDump()
+12-29 11:29:29.769   940   940 D libcomposer_ext: DeviceImplAidl::ParseGetDispDump(), dpy 1, dst (160, 130), dump_point 1
+12-29 11:29:29.769   940   940 I hwcomposer: [HWC] getDispDump(), dpy 1, (795,3,955,133), (160, 130), (1, 2), (-1), (-1), (0xb400007d5ca22040)  
+12-29 11:29:29.769   940   940 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 1, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:29.769   940   940 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:29.770   940   940 I hwcomposer: [DISP_DUMP] setDumpBuf(), dpy(0), src(795, 3, 955, 133), dst(160, 130), (1, 2), -1, (-1), (0xb400007d5ca22040)  
+12-29 11:29:29.770   940   940 I hwcomposer: [HWC] (0)fire a callback of refresh to SF[9]  
+12-29 11:29:29.781   940   940 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::NotifyDispDumpReady()
+12-29 11:29:29.782  1354  2105 D libcomposer_ext: ClientCallbackAidl::asyncPerform(15)
+12-29 11:29:29.782  1354  2105 D libcomposer_ext: ClientImplAidl::ParseNotifyDispDumpReady()
+12-29 11:29:29.782   940  1512 I android.hardware.graphics.composer@3.2-service: Sensor: notify citsensorservice to trigger cwb
+12-29 11:29:29.783  1354  2119 I libsensor-displayalgo: mframeBufferManager request
+12-29 11:29:29.784  1354  2108 I libsensor-frameBufferManager: request dump start
+12-29 11:29:29.784  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:29.785   940   940 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:29.785   940   940 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:29.785   940   940 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 1, (0,0,160,130), (160, 130), 3  
+12-29 11:29:29.785   940   940 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 0, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:29.785   940   940 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:29.785   940   940 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 1, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:29.785  1354  2108 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : first_time getDispDump Enable ret = 0
+12-29 11:29:29.786  1354  2108 D libcomposer_ext: ClientImplAidl::getDispDump(), dpy 1, dst (160, 130), dump_point 1, release_fence -1
+12-29 11:29:29.787   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(14), client_handle: 1
+12-29 11:29:29.787   940   964 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDump()
+12-29 11:29:29.787   940   964 D libcomposer_ext: DeviceImplAidl::ParseGetDispDump(), dpy 1, dst (160, 130), dump_point 1
+12-29 11:29:29.787   940   964 I hwcomposer: [HWC] getDispDump(), dpy 1, (795,3,955,133), (160, 130), (1, 2), (-1), (-1), (0xb400007d5ca23d00)  
+12-29 11:29:29.787   940   964 I hwcomposer: [DRMDEV] isSupportWbParams(), id_crtc 113, id_connector 32, dump_point 1, src(160, 130), dst(160, 130), config 0  
+12-29 11:29:29.787   940   964 E hwcomposer: [DRMDEV] isSupportWbParams(), disp(1220, 2712)  
+12-29 11:29:29.787   940   964 I hwcomposer: [DISP_DUMP] setDumpBuf(), dpy(0), src(795, 3, 955, 133), dst(160, 130), (1, 2), -1, (-1), (0xb400007d5ca23d00)  
+12-29 11:29:29.787   940   964 I hwcomposer: [HWC] (0)fire a callback of refresh to SF[9]  
+12-29 11:29:29.797   940   964 D libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::NotifyDispDumpReady()
+12-29 11:29:29.807  1354  2105 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:29.807   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:29.807   940   964 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:29.807   940   964 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 0, (0,0,160,130), (160, 130), 3  
+12-29 11:29:29.807   940   964 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 0, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:29.808  1354  2105 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : getDispDump_Disable ret = 0
+12-29 11:29:29.809  1354  2105 D libcomposer_ext: ClientCallbackAidl::asyncPerform(15)
+12-29 11:29:29.809  1354  2105 D libcomposer_ext: ClientImplAidl::ParseNotifyDispDumpReady()
+12-29 11:29:29.809  1354  2109 D libsensor-parseRGB: the value of RGB [72.975012 71.552928 70.086329], powPara: 1.447672
+12-29 11:29:29.827  7352  7352 I adbd    : adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-t' '500''
+12-29 11:29:29.830  1354  2105 D libcomposer_ext: ClientImplAidl::getDispDumpEnable()
+12-29 11:29:29.830   940   964 D libcomposer_ext: DeviceImplAidl::syncPerform(13), client_handle: 1
+12-29 11:29:29.830   940   964 E libcomposer_ext: DeviceImplAidl::DeviceClientContextAidl::ParseGetDispDumpEnable()
+12-29 11:29:29.830   940   964 I hwcomposer: [HWC] getDispDumpEnable(), dpy 1, enable 0, (0,0,160,130), (160, 130), 3  
+12-29 11:29:29.830   940   964 I hwcomposer: [DISP_DUMP] setEnable(), dpy(0), enable 0, src(0, 0, 160, 130), dst(160, 130), fmt 0x3  
+12-29 11:29:29.831  1354  2105 E libsensor-frameBufferManager: frameBufferManager_sensor_debug : getDispDump_Disable ret = 0
+12-29 11:29:29.833  1354  2109 D libsensor-parseRGB: the value of RGB [72.975012 71.552928 70.086329], powPara: 1.447672

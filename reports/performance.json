@@ -1,0 +1,212 @@
+{
+  "metadata": {
+    "captured_at_utc": "2026-12-29T14:29:30.424192+00:00",
+    "packages": [
+      "com.miui.calculator",
+      "com.miui.notes"
+    ],
+    "iterations": 5,
+    "logcat_file": "evidence\\logcat-tail.txt",
+    "crash_or_anr_log_lines": [],
+    "limitations": "Logcat is a bounded tail and may include events outside this test run."
+  },
+  "summary": {
+    "sample_count": 10,
+    "average_response_seconds": 0.7232,
+    "maximum_response_seconds": 0.867,
+    "failure_count": 0,
+    "failure_rate": 0.0
+  },
+  "samples": [
+    {
+      "iteration": 1,
+      "package": "com.miui.calculator",
+      "duration_seconds": 0.788,
+      "failure": null,
+      "screenshot": "evidence\\switch-1-com_miui_calculator.png",
+      "screen_analysis": {
+        "width": 1220,
+        "height": 2712,
+        "mean_brightness": 9.413460213259828,
+        "dark_pixel_ratio": 0.8274825910343827,
+        "potential_black_screen": false
+      },
+      "foreground_activity": "com.miui.calculator/.cal.CalculatorActivity",
+      "memory_total_kb": 84479,
+      "cpu_top_lines": [
+        "20288 u0_a278      10 -10 7.0G 130M  93M S  0.0   1.7   0:02.51 com.miui.calculator"
+      ]
+    },
+    {
+      "iteration": 1,
+      "package": "com.miui.notes",
+      "duration_seconds": 0.732,
+      "failure": null,
+      "screenshot": "evidence\\switch-1-com_miui_notes.png",
+      "screen_analysis": {
+        "width": 1220,
+        "height": 2712,
+        "mean_brightness": 5.819140492770443,
+        "dark_pixel_ratio": 0.9147151095314087,
+        "potential_black_screen": false
+      },
+      "foreground_activity": "com.miui.notes/.ui.NotesListActivity",
+      "memory_total_kb": 122953,
+      "cpu_top_lines": [
+        "24396 u0_a280      10 -10 7.8G 133M  97M S  0.0   1.7   0:02.56 com.miui.notes"
+      ]
+    },
+    {
+      "iteration": 2,
+      "package": "com.miui.calculator",
+      "duration_seconds": 0.663,
+      "failure": null,
+      "screenshot": "evidence\\switch-2-com_miui_calculator.png",
+      "screen_analysis": {
+        "width": 1220,
+        "height": 2712,
+        "mean_brightness": 8.166856170511146,
+        "dark_pixel_ratio": 0.8553426785627932,
+        "potential_black_screen": false
+      },
+      "foreground_activity": "com.miui.calculator/.cal.CalculatorActivity",
+      "memory_total_kb": 84551,
+      "cpu_top_lines": [
+        "20288 u0_a278      10 -10 7.0G 130M  94M S  0.0   1.7   0:02.69 com.miui.calculator"
+      ]
+    },
+    {
+      "iteration": 2,
+      "package": "com.miui.notes",
+      "duration_seconds": 0.7,
+      "failure": null,
+      "screenshot": "evidence\\switch-2-com_miui_notes.png",
+      "screen_analysis": {
+        "width": 1220,
+        "height": 2712,
+        "mean_brightness": 8.105081241839548,
+        "dark_pixel_ratio": 0.8692541346293341,
+        "potential_black_screen": false
+      },
+      "foreground_activity": "com.miui.notes/.ui.NotesListActivity",
+      "memory_total_kb": 122245,
+      "cpu_top_lines": [
+        "24396 u0_a280      10 -10 7.8G 134M  97M S  0.0   1.7   0:02.68 com.miui.notes"
+      ]
+    },
+    {
+      "iteration": 3,
+      "package": "com.miui.calculator",
+      "duration_seconds": 0.867,
+      "failure": null,
+      "screenshot": "evidence\\switch-3-com_miui_calculator.png",
+      "screen_analysis": {
+        "width": 1220,
+        "height": 2712,
+        "mean_brightness": 12.115616688427874,
+        "dark_pixel_ratio": 0.7682872721118043,
+        "potential_black_screen": false
+      },
+      "foreground_activity": "com.miui.calculator/.cal.CalculatorActivity",
+      "memory_total_kb": 84539,
+      "cpu_top_lines": [
+        "20288 u0_a278      10 -10 7.0G 130M  93M S  0.0   1.7   0:02.89 com.miui.calculator"
+      ]
+    },
+    {
+      "iteration": 3,
+      "package": "com.miui.notes",
+      "duration_seconds": 0.704,
+      "failure": null,
+      "screenshot": "evidence\\switch-3-com_miui_notes.png",
+      "screen_analysis": {
+        "width": 1220,
+        "height": 2712,
+        "mean_brightness": 6.507737015813143,
+        "dark_pixel_ratio": 0.9014190120412012,
+        "potential_black_screen": false
+      },
+      "foreground_activity": "com.miui.notes/.ui.NotesListActivity",
+      "memory_total_kb": 114242,
+      "cpu_top_lines": [
+        "24396 u0_a280      10 -10 7.8G 135M  99M S  0.0   1.8   0:02.80 com.miui.notes"
+      ]
+    },
+    {
+      "iteration": 4,
+      "package": "com.miui.calculator",
+      "duration_seconds": 0.693,
+      "failure": null,
+      "screenshot": "evidence\\switch-4-com_miui_calculator.png",
+      "screen_analysis": {
+        "width": 1220,
+        "height": 2712,
+        "mean_brightness": 8.676938258619856,
+        "dark_pixel_ratio": 0.8436753469703564,
+        "potential_black_screen": false
+      },
+      "foreground_activity": "com.miui.calculator/.cal.CalculatorActivity",
+      "memory_total_kb": 84601,
+      "cpu_top_lines": [
+        "20288 u0_a278      10 -10 7.0G 130M  94M S  0.0   1.7   0:03.07 com.miui.calculator"
+      ]
+    },
+    {
+      "iteration": 4,
+      "package": "com.miui.notes",
+      "duration_seconds": 0.693,
+      "failure": null,
+      "screenshot": "evidence\\switch-4-com_miui_notes.png",
+      "screen_analysis": {
+        "width": 1220,
+        "height": 2712,
+        "mean_brightness": 7.75822331834228,
+        "dark_pixel_ratio": 0.8744731974466851,
+        "potential_black_screen": false
+      },
+      "foreground_activity": "com.miui.notes/.ui.NotesListActivity",
+      "memory_total_kb": 121058,
+      "cpu_top_lines": [
+        "24396 u0_a280      10 -10 7.8G 136M  99M S  0.0   1.8   0:02.91 com.miui.notes"
+      ]
+    },
+    {
+      "iteration": 5,
+      "package": "com.miui.calculator",
+      "duration_seconds": 0.717,
+      "failure": null,
+      "screenshot": "evidence\\switch-5-com_miui_calculator.png",
+      "screen_analysis": {
+        "width": 1220,
+        "height": 2712,
+        "mean_brightness": 11.103949356835438,
+        "dark_pixel_ratio": 0.7937935224140432,
+        "potential_black_screen": false
+      },
+      "foreground_activity": "com.miui.calculator/.cal.CalculatorActivity",
+      "memory_total_kb": 84508,
+      "cpu_top_lines": [
+        "20288 u0_a278      10 -10 7.0G 130M  93M S  0.0   1.7   0:03.29 com.miui.calculator"
+      ]
+    },
+    {
+      "iteration": 5,
+      "package": "com.miui.notes",
+      "duration_seconds": 0.675,
+      "failure": null,
+      "screenshot": "evidence\\switch-5-com_miui_notes.png",
+      "screen_analysis": {
+        "width": 1220,
+        "height": 2712,
+        "mean_brightness": 7.221503397166208,
+        "dark_pixel_ratio": 0.8874652425165627,
+        "potential_black_screen": false
+      },
+      "foreground_activity": "com.miui.notes/.ui.NotesListActivity",
+      "memory_total_kb": 120876,
+      "cpu_top_lines": [
+        "24396 u0_a280      10 -10 7.8G 136M  99M S  0.0   1.8   0:03.04 com.miui.notes"
+      ]
+    }
+  ]
+}
